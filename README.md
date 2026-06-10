@@ -67,8 +67,6 @@ O dashboard apresenta os seguintes indicadores:
 
 ## 📷 Dashboard
 
-Adicione aqui uma imagem do dashboard:
-
 ![Dashboard](imagens/Dashboard-overview.PNG)
 ![Dashboard](imagens/Dashboard-filter.PNG)
 ![Dashboard](imagens/Dashboard3.PNG)
